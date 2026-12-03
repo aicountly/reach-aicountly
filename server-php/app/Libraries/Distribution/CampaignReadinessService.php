@@ -98,7 +98,7 @@ class CampaignReadinessService
 
     /**
      * EMAIL_PROVIDER=aicountly_email: campaign mail goes to AICOUNTLY's Email API (marketing pool),
-     * From reach@news.aicountly.io. Whether each setting is present — never its value.
+     * From reach@news.aicountly.net. Whether each setting is present — never its value.
      *
      * @return array<string,mixed>
      */
