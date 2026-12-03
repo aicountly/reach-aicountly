@@ -130,7 +130,7 @@ States used below and on the readiness page: **ready**, **test_mode**
   through AICOUNTLY's own mail server via the central Email delivery API
   (email-aicountly `docs/DELIVERY_API.md`): `POST {AICOUNTLY_EMAIL_API_URL}/v1/service/deliveries`,
   `X-Service-Key: {AICOUNTLY_EMAIL_SERVICE_KEY}`, category `marketing` (marketing IP
-  pool), one recipient per request, From `reach@news.aicountly.io` (fixed by the API),
+  pool), one recipient per request, From `reach@news.aicountly.net` (fixed by the API),
   the https one-click `unsubscribe_url` required (`REACH_APP_URL` must be https).
   `Idempotency-Key: reach:<attempt key>` (`reach:d<dispatch>:r<recipient>`) is the
   same for every retry of a recipient. 429/503/timeouts are retried in the request

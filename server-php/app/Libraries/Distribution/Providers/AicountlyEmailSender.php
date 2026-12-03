@@ -18,7 +18,7 @@ use App\Libraries\Email\EmailDispatcher;
  *
  * Selected only by EMAIL_PROVIDER=aicountly_email (ChannelProviderFactory); every other value keeps
  * the Console-registry path (GatewayEmailSender). The From address is the Email API's
- * (`reach@news.aicountly.io`) — a product cannot choose another.
+ * (`reach@news.aicountly.net`) — a product cannot choose another.
  *
  * Answers (contract):
  *   202 / 200 replayed       accepted; the delivery id is the provider message id (a replay
