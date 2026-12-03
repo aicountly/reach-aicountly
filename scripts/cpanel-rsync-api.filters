@@ -20,6 +20,7 @@ P .env
 # existed: covers 404'd in the console and on aicountly.com. "dir/***" is the
 # documented idiom for "this directory and everything inside it".
 P writable/.reach_seed_complete
+P writable/ops/***
 P writable/cache/***
 P writable/logs/***
 P writable/session/***
